@@ -1,0 +1,17 @@
+{
+    "id": "bearcms/canvas-theme-addon",
+    "name": "Canvas Theme",
+    "description": "",
+    "author": {
+        "name": "Bear CMS",
+        "email": "support@bearcms.com",
+        "url": "https://bearcms.com/"
+    },
+    "media": [
+        {
+            "filename": "/assets/1.jpg",
+            "width": 1680,
+            "height": 1260
+        }
+    ]
+}
